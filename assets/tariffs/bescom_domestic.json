@@ -1,0 +1,13 @@
+{
+  "id":"bescom_domestic_2024",
+  "name":"BESCOM Domestic Tariff (2024)",
+  "effectiveFrom":"2024-04-01",
+  "fixedCharge":100.0,
+  "dutyPercent":9.0,
+  "slabs":[
+    {"upto":50,"rate":3.75},
+    {"upto":100,"rate":5.20},
+    {"upto":200,"rate":7.20},
+    {"upto":null,"rate":8.50}
+  ]
+}

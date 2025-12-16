@@ -1,0 +1,139 @@
+{
+  "domestic": {
+    "id": "bescom_domestic_2024",
+    "name": "BESCOM Domestic Tariff (AEH) (2024)",
+    "effectiveFrom": "2024-04-01",
+    "category": "Domestic",
+    "slabs": [
+      {"upto": 50, "rate": 3.75},
+      {"upto": 100, "rate": 5.20},
+      {"upto": 200, "rate": 7.20},
+      {"upto": null, "rate": 8.50}
+    ],
+    "fixedCharge": 100.0,
+    "electricityDutyPercent": 9.0,
+    "facPercent": 5.0,
+    "meterRent": 20.0,
+    "gstPercent": 0.0
+  },
+  "commercial": {
+    "id": "bescom_commercial_2024",
+    "name": "BESCOM Commercial Tariff (2024)",
+    "effectiveFrom": "2024-04-01",
+    "category": "Commercial",
+    "slabs": [
+      {"upto": 50, "rate": 5.00},
+      {"upto": 100, "rate": 6.50},
+      {"upto": 200, "rate": 8.00},
+      {"upto": 400, "rate": 9.00},
+      {"upto": null, "rate": 10.00}
+    ],
+    "fixedCharge": 200.0,
+    "electricityDutyPercent": 9.0,
+    "facPercent": 7.0,
+    "meterRent": 50.0,
+    "gstPercent": 18.0
+  },
+  "industrial": {
+    "id": "bescom_industrial_2024",
+    "name": "BESCOM Industrial (LT Industrial) Tariff (2024)",
+    "effectiveFrom": "2024-04-01",
+    "category": "Industrial",
+    "slabs": [
+      {"upto": 100, "rate": 6.00},
+      {"upto": 300, "rate": 7.00},
+      {"upto": 500, "rate": 8.00},
+      {"upto": null, "rate": 9.00}
+    ],
+    "fixedCharge": 500.0,
+    "electricityDutyPercent": 9.0,
+    "facPercent": 8.0,
+    "meterRent": 100.0,
+    "gstPercent": 18.0
+  },
+  "construction": {
+    "id": "bescom_construction_2024",
+    "name": "BESCOM Construction Tariff (2024)",
+    "effectiveFrom": "2024-04-01",
+    "category": "Construction",
+    "slabs": [
+      {"upto": 100, "rate": 7.00},
+      {"upto": 300, "rate": 8.00},
+      {"upto": 500, "rate": 9.00},
+      {"upto": null, "rate": 10.00}
+    ],
+    "fixedCharge": 300.0,
+    "electricityDutyPercent": 9.0,
+    "facPercent": 6.0,
+    "meterRent": 75.0,
+    "gstPercent": 18.0
+  },
+  "educational": {
+    "id": "bescom_educational_2024",
+    "name": "BESCOM Schools/Colleges/Temples Tariff (2024)",
+    "effectiveFrom": "2024-04-01",
+    "category": "Educational",
+    "slabs": [
+      {"upto": 50, "rate": 3.50},
+      {"upto": 100, "rate": 4.50},
+      {"upto": 200, "rate": 5.50},
+      {"upto": null, "rate": 6.50}
+    ],
+    "fixedCharge": 80.0,
+    "electricityDutyPercent": 0.0,
+    "facPercent": 3.0,
+    "meterRent": 15.0,
+    "gstPercent": 0.0
+  },
+  "hospital": {
+    "id": "bescom_hospital_2024",
+    "name": "BESCOM Hospitals Tariff (2024)",
+    "effectiveFrom": "2024-04-01",
+    "category": "Hospital",
+    "slabs": [
+      {"upto": 100, "rate": 4.00},
+      {"upto": 200, "rate": 5.00},
+      {"upto": 400, "rate": 6.00},
+      {"upto": null, "rate": 7.00}
+    ],
+    "fixedCharge": 150.0,
+    "electricityDutyPercent": 0.0,
+    "facPercent": 4.0,
+    "meterRent": 30.0,
+    "gstPercent": 0.0
+  },
+  "ev_charging": {
+    "id": "bescom_ev_charging_2024",
+    "name": "BESCOM EV Charging Tariff (2024)",
+    "effectiveFrom": "2024-04-01",
+    "category": "EV Charging",
+    "slabs": [
+      {"upto": 100, "rate": 6.50},
+      {"upto": 300, "rate": 7.50},
+      {"upto": 500, "rate": 8.50},
+      {"upto": null, "rate": 9.50}
+    ],
+    "fixedCharge": 250.0,
+    "electricityDutyPercent": 9.0,
+    "facPercent": 7.0,
+    "meterRent": 60.0,
+    "gstPercent": 18.0
+  },
+  "agriculture": {
+    "id": "bescom_agriculture_2024",
+    "name": "BESCOM Agriculture (IP Sets) Tariff (2024)",
+    "effectiveFrom": "2024-04-01",
+    "category": "Agriculture",
+    "slabs": [
+      {"upto": 100, "rate": 2.50},
+      {"upto": 300, "rate": 3.00},
+      {"upto": 500, "rate": 3.50},
+      {"upto": null, "rate": 4.00}
+    ],
+    "fixedCharge": 50.0,
+    "electricityDutyPercent": 0.0,
+    "facPercent": 2.0,
+    "meterRent": 10.0,
+    "gstPercent": 0.0
+  }
+}

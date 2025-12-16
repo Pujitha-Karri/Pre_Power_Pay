@@ -1,0 +1,48 @@
+name: prepaid_power_pay
+description: P3 - Prepaid Power Pay Application
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  cloud_firestore: ^4.8.0
+  firebase_core: ^2.15.0
+  firebase_auth: ^4.10.0
+  shared_preferences: ^2.2.2
+  # charts
+  fl_chart: ^1.1.1
+  # pdf
+  pdf: ^3.8.0
+  printing: ^5.10.0
+  # local notifications
+  flutter_local_notifications: ^17.0.0
+  # responsive design
+  sizer: ^2.0.15
+  # additional dependencies
+  connectivity_plus: ^6.0.3
+  path_provider: ^2.1.3
+  intl: ^0.19.0
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.10
+  firebase_messaging: ^14.7.10
+  flutter_slidable: ^3.1.0
+  open_file: ^3.3.2
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/logo/
+    - assets/tariffs/
+    - assets/tariffs/
